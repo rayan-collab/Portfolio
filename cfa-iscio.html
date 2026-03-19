@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+  (function() {
+    try {
+      var localTheme = localStorage.getItem("theme");
+      var osTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      var theme = localTheme || osTheme;
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch(e) {}
+  })();
+</script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rayan KIFANI - CFA ISCIO</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/webp" href="favicon.webp">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="index.html" class="logo">Rayan KIFANI</a>
+    <nav>
+      <a href="index.html">À propos de moi</a>
+      <a href="cfa-iscio.html" class="active">CFA ISCIO</a>
+      <a href="entreprise.html">Entreprise</a>
+      <a href="projets.html">Projets</a>
+      <a href="veille.html">Veille</a>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- TITRE -->
+    <div class="page-title">
+      <h1>Le CFA ISCIO et le BTS SIO</h1>
+    </div>
+
+    <!-- PRÉSENTATION CFA -->
+    <div class="cfa-intro">
+      <img src="images/iscio-logo.jpg" alt="Logo CFA ISCIO" />
+      <div class="cfa-intro-text">
+        <p>Basé à Orsay (91), le <strong>CFA ISCIO</strong> est un établissement d'enseignement supérieur spécialisé dans l'alternance. Son approche pédagogique est résolument tournée vers la professionnalisation, me permettant d'allier l'acquisition de bases théoriques solides en cours et la mise en pratique immédiate des technologies sur le terrain, en entreprise.</p>
+      </div>
+    </div>
+
+    <!-- BTS SIO -->
+    <h2 class="bts-title">Le cursus BTS SIO</h2>
+    <p class="bts-subtitle">Le Brevet de Technicien Supérieur aux Services Informatiques aux Organisations (SIO) est une formation certifiante sur deux ans. Elle prépare de futurs techniciens supérieurs capables de répondre aux exigences de transformation numérique des entreprises, à travers deux parcours distincts : l'infrastructure (SISR) et le développement (SLAM).</p>
+
+    <!-- OPTIONS GRID -->
+    <div class="options-grid">
+
+      <!-- SISR -->
+      <div class="option-card">
+        <h3>SISR</h3>
+        <img src="images/sisr.webp" alt="Option SISR" />
+        <p>L'option SISR (Solutions d'infrastructures, systèmes et réseaux) est destinée aux étudiants qui s'orientent vers les métiers liés à la conception et la maintenance d'infrastructures réseaux.</p>
+        <strong>Les débouchés sont :</strong>
+        <ul>
+          <li>Pilote d'exploitation</li>
+          <li>Administrateur systèmes et réseaux</li>
+          <li>Technicien d'infrastructure</li>
+          <li>Technicien réseau et télécoms</li>
+          <li>Technicien systèmes et réseaux</li>
+          <li>Informaticien support et déploiement</li>
+        </ul>
+      </div>
+
+      <!-- SLAM -->
+      <div class="option-card">
+        <h3>SLAM</h3>
+        <img src="images/slam.webp" alt="Option SLAM" />
+        <p>L'option SLAM (Solutions Logicielles et Applications Métier) est destinée aux étudiants qui s'orientent vers les métiers liés à la conception et la maintenance de programmes applicatifs.</p>
+        <strong>Les débouchés sont :</strong>
+        <ul>
+          <li>Responsable des services applicatifs</li>
+          <li>Développeur d'applications informatiques</li>
+          <li>Développeur informatique</li>
+          <li>Analyste d'applications ou d'études</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h2>Téléphone</h2>
+      <p>07 53 57 42 38</p>
+    </div>
+    <div>
+      <h2>E-mail</h2>
+      <p><a href="mailto:rayankifani03@gmail.com">rayankifani03@gmail.com</a></p>
+    </div>
+    <div>
+      <h2>Réseau Social</h2>
+      <div class="footer-social">
+        <a href="http://www.linkedin.com/in/rkif-944187198" target="_blank" rel="noopener">
+          <img src="images/linkedin.png" alt="LinkedIn" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+<script src="theme-switcher.js"></script></body>
+</html>

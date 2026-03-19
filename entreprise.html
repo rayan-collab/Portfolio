@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+  (function() {
+    try {
+      var localTheme = localStorage.getItem("theme");
+      var osTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      var theme = localTheme || osTheme;
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch(e) {}
+  })();
+</script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rayan KIFANI - Entreprise</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/webp" href="favicon.webp">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="index.html" class="logo">Rayan KIFANI</a>
+    <nav>
+      <a href="index.html">À propos de moi</a>
+      <a href="cfa-iscio.html">CFA ISCIO</a>
+      <a href="entreprise.html" class="active">Entreprise</a>
+      <a href="projets.html">Projets</a>
+      <a href="veille.html">Veille</a>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- INTRO BRUNEAU -->
+    <div class="entreprise-intro">
+      <img src="images/bruneau-logo.png" alt="Logo Bruneau" />
+      <p><strong>Le groupe Bruneau</strong></p>
+      <p>Bruneau est le spécialiste européen de l'équipement de travail pour les professionnels.</p>
+      <p>Né d'une petite entreprise familiale en 1955 à Paris à l'initiative de Jean-Marie Bruneau, l'enseigne se développe au fil des ans et rayonne aujourd'hui dans 6 pays : la France, la Belgique, l'Espagne, l'Italie, les Pays-Bas et le Luxembourg...</p>
+    </div>
+
+    <!-- MISSIONS GRID -->
+    <div class="missions-grid">
+
+      <div class="mission-block">
+        <div class="mission-text">
+          <h3>Assistance Utilisateurs (Helpdesk N1/N2)</h3>
+          <p>Au cœur de mon rôle, j'assure le support technique pour l'ensemble des collaborateurs du groupe. Mon objectif est d'intervenir rapidement sur les incidents matériels et logiciels afin de minimiser les interruptions de service et d'accompagner les utilisateurs dans la prise en main de leurs outils.</p>
+        </div>
+        <img src="images/bruneau-datacenter.jpg" alt="Assistance" />
+      </div>
+
+      <div class="mission-block reversed">
+        <div class="mission-text">
+          <h3>Administration Systèmes & Réseaux</h3>
+          <p>Le maintien en conditions opérationnelles (MCO) de notre infrastructure est une priorité absolue. Je participe activement à la gestion du parc informatique, au déploiement des mises à jour critiques et au renouvellement matériel pour garantir des performances optimales à l'échelle européenne.</p>
+        </div>
+        <img src="images/rgpd.png" alt="Entretien et administration" />
+      </div>
+
+      <div class="mission-block">
+        <div class="mission-text">
+          <h3>Conformité et Gestion des Données (RGPD)</h3>
+          <p>Toutes les données de l'entreprise sont centralisées et hébergées sur un cloud souverain en France. Je veille à l'application stricte des politiques de sécurité et collabore étroitement avec notre DPO pour assurer une conformité totale au RGPD (Règlement Général sur la Protection des Données).</p>
+        </div>
+        <img src="images/protection.png" alt="Protection des données" />
+      </div>
+
+      <div class="mission-block reversed">
+        <div class="mission-text">
+          <h3>Cybersécurité et Prévention</h3>
+          <p>En tant qu'acteur européen majeur, Bruneau est une cible fréquente d'attaques cybernétiques. Je contribue à la sécurisation de l'infrastructure en monitorant les alertes de sécurité, en isolant les menaces (phishing, malwares) et en sensibilisant les utilisateurs aux bonnes pratiques.</p>
+        </div>
+        <img src="images/privacy.jpg" alt="Protection des utilisateurs" />
+      </div>
+
+    </div>
+
+    <!-- MES TÂCHES EN ENTREPRISE -->
+    <h2 class="taches-title">Mes outils du quotidien</h2>
+    <p class="taches-subtitle">Pour mener à bien mes missions d'administration et de support, je maîtrise et administre quotidiennement les solutions suivantes :</p>
+
+    <div class="tools-grid">
+
+      <div class="tool-card">
+        <img src="images/sccm.jpg" alt="SCCM" />
+        <h3>Microsoft SCCM (MECM)</h3>
+        <p>J'utilise cet outil de télédistribution pour déployer massivement des applications, des mises à jour de sécurité et de nouveaux systèmes d'exploitation sur l'ensemble des postes clients du réseau.</p>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/bureau-distance-icon.png" alt="Bureau à distance" />
+        <h3>Administration à Distance (RDP)</h3>
+        <p>L'accès à distance (RDP, VNC) est indispensable dans mon workflow. Il me permet d'administrer nos serveurs virtuels Windows Server et de prendre la main sur les postes de nos collaborateurs européens pour des dépannages rapides.</p>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/cisco.png" alt="Cisco Secure Email" />
+        <h3>Cisco Secure Email</h3>
+        <p>Je m'appuie sur cette passerelle de sécurité (associée à Forcepoint) pour bloquer en amont les tentatives de phishing, les spams et les pièces jointes malveillantes (zip piégés) avant qu'ils n'atteignent nos utilisateurs.</p>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/sentinelone.png" alt="SentinelOne" />
+        <h3>EDR SentinelOne</h3>
+        <p>Ce puissant antivirus nouvelle génération (EDR) me permet de surveiller l'activité des postes en temps réel. En cas de détection de comportement suspect (malware, ransomware), je l'utilise pour isoler la machine et neutraliser l'attaque.</p>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/office.png" alt="Office 365" />
+        <h3>Environnement Microsoft 365</h3>
+        <p>J'administre la suite collaborative (Word, Excel, Teams, SharePoint) via le portail d'administration Microsoft, en gérant les licences, les accès et le dépannage des environnements utilisateurs.</p>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/exchange.png" alt="Exchange" />
+        <h3>Microsoft Exchange</h3>
+        <p>J'interviens régulièrement sur l'administration des flux de messagerie, la création de boîtes partagées, la gestion des calendriers et le routage des emails au sein de notre architecture hybride/Cloud.</p>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h2>Téléphone</h2>
+      <p>07 53 57 42 38</p>
+    </div>
+    <div>
+      <h2>E-mail</h2>
+      <p><a href="mailto:rayankifani03@gmail.com">rayankifani03@gmail.com</a></p>
+    </div>
+    <div>
+      <h2>Réseau Social</h2>
+      <div class="footer-social">
+        <a href="http://www.linkedin.com/in/rkif-944187198" target="_blank" rel="noopener">
+          <img src="images/linkedin.png" alt="LinkedIn" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+<script src="theme-switcher.js"></script></body>
+</html>

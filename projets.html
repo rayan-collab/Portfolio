@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+  (function() {
+    try {
+      var localTheme = localStorage.getItem("theme");
+      var osTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      var theme = localTheme || osTheme;
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch(e) {}
+  })();
+</script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rayan KIFANI - Projets</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/webp" href="favicon.webp">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <a href="index.html" class="logo">Rayan KIFANI</a>
+    <nav>
+      <a href="index.html">À propos de moi</a>
+      <a href="cfa-iscio.html">CFA ISCIO</a>
+      <a href="entreprise.html">Entreprise</a>
+      <a href="projets.html" class="active">Projets</a>
+      <a href="veille.html">Veille</a>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- TITRE -->
+    <div class="page-title">
+      <h1>Mes Réalisations</h1>
+      <div class="divider"></div>
+      <p>Découvrez l'ensemble de mes projets d'infrastructure, de sécurité et d'administration système réalisés au cours de ma formation et de mon alternance.</p>
+    </div>
+
+    <!-- SOUS-TITRE -->
+    <p style="text-align:center; margin-bottom:48px;">
+      <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_bc90f9b6d91d412fb7067ef5ea74b6dd.pdf"
+         target="_blank" rel="noopener" style="color:var(--accent); font-size:0.95rem; font-weight:600; text-decoration:none; padding:10px 20px; border-radius:8px; background:var(--accent-faint);">
+        📋 Consulter mon Tableau de Synthèse (PDF)
+      </a>
+    </p>
+
+    <!-- PROJETS GRID -->
+    <div class="projets-grid">
+
+      <div class="projet-card">
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_6104f21394434038a184748dc6ed3b63.pdf" target="_blank" rel="noopener">
+          <img src="images/proj-ad.png" alt="Active Directory" />
+        </a>
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_6104f21394434038a184748dc6ed3b63.pdf" target="_blank" rel="noopener">Déploiement & Administration d'un domaine Active Directory (Windows Server)</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_08cfa492e620490ca86c8777baaf70da.pdf" target="_blank" rel="noopener">
+          <img src="images/proj-strategies.jpg" alt="Stratégies de groupe" style="height: 96px; width: auto; border-radius: 16px; display: block; margin: 0 auto; box-shadow: 0 4px 10px rgba(0,0,0,0.08);" />
+        </a>
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_08cfa492e620490ca86c8777baaf70da.pdf" target="_blank" rel="noopener">Sécurisation du parc via GPO (Restrictions système & uniformisation UI)</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_3cdec1fbaf8d49bc906254242986eca2.pdf" target="_blank" rel="noopener">
+          <img src="https://img.icons8.com/color/96/000000/computer-support.png" alt="Bureau à distance" />
+        </a>
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_3cdec1fbaf8d49bc906254242986eca2.pdf" target="_blank" rel="noopener">Mise en place de l'administration à distance (RDP sécurisé)</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="https://walfox91.github.io/IRIS_SECURE/" target="_blank" rel="noopener">
+          <img src="images/proj-iris.png" alt="Iris Secure" style="border-radius: 24px; object-fit: cover; width: 96px; height: 96px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);" />
+        </a>
+        <a href="https://walfox91.github.io/IRIS_SECURE/" target="_blank" rel="noopener">Création d'une plateforme web (HTML/CSS) pour l'entreprise IRIS SECURE</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="pdfs/08_processus-onboarding.pdf" target="_blank" rel="noopener">
+          <img src="images/proj-compte.png" alt="Nouveaux arrivants" />
+        </a>
+        <a href="pdfs/08_processus-onboarding.pdf" target="_blank" rel="noopener">Processus Onboarding : Création & sécurisation des accès pour les nouveaux arrivants</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="pdfs/09_audit-inventaire.pdf" target="_blank" rel="noopener">
+          <img src="images/proj-inventaire.png" alt="Inventaire" />
+        </a>
+        <a href="pdfs/09_audit-inventaire.pdf" target="_blank" rel="noopener">Audit & Inventaire complet du parc informatique</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_235a9ba8c6774c19bfc64ef1c62d9365.pdf" target="_blank" rel="noopener">
+          <img src="images/proj-assistance.png" alt="Assistance utilisateurs" />
+        </a>
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_235a9ba8c6774c19bfc64ef1c62d9365.pdf" target="_blank" rel="noopener">Support & Assistance IT : Gestion des incidents de bout en bout (N1/N2)</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_c0d733f353f84308b2ef0f80a4bdd5d7.pdf" target="_blank" rel="noopener">
+          <img src="images/proj-glpi.gif" alt="GLPI" />
+        </a>
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_c0d733f353f84308b2ef0f80a4bdd5d7.pdf" target="_blank" rel="noopener">Déploiement de GLPI : Centralisation du Helpdesk & Asset Management</a>
+      </div>
+
+      <div class="projet-card">
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_a69b8a52e17b4d4c9af6b95aba66f299.pdf" target="_blank" rel="noopener">
+          <img src="images/proj-config-reseau.webp" alt="Configuration réseau" />
+        </a>
+        <a href="https://838cb6ad-b1d1-4c19-aea8-298a0bd9b7f9.filesusr.com/ugd/e06416_a69b8a52e17b4d4c9af6b95aba66f299.pdf" target="_blank" rel="noopener">Mastérisation, préparation réseau & déploiement de postes de travail</a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h2>Téléphone</h2>
+      <p>07 53 57 42 38</p>
+    </div>
+    <div>
+      <h2>E-mail</h2>
+      <p><a href="mailto:rayankifani03@gmail.com">rayankifani03@gmail.com</a></p>
+    </div>
+    <div>
+      <h2>Réseau Social</h2>
+      <div class="footer-social">
+        <a href="http://www.linkedin.com/in/rkif-944187198" target="_blank" rel="noopener">
+          <img src="images/linkedin.png" alt="LinkedIn" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+<script src="theme-switcher.js"></script></body>
+</html>
